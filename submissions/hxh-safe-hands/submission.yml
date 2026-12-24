@@ -1,0 +1,18 @@
+# Do not write people's names, phone numbers or emails here.
+
+team_name: HXH
+problem: 2
+principle: Unity and Integrity
+live_url:
+
+# Only list features that work. Aim for 4 to 7.
+features:
+  - "Three-level eyes-free emergency triggers (Warning fake incoming call, Danger local 60s segmented CameraX video recording, Catastrophe sequential call cascade) via ESP32 BLE wearable or on-screen buttons"
+  - "Real-time GPS location tracking and live status message chatbox (with quick presets) synced via Cloud Firestore"
+  - "Dual-role Android app (Victim and Rescuer screens) with invite-code rescuer linking, in-app MapLibre map, and distinct 30+ second alarm sounds via FCM"
+  - "Authenticated Next.js Responder Map web portal with live Leaflet map, severity-coded SVG emblems (triangle, diamond, pulsing octagon), legend counts, and real-time victim status dialogs"
+  - "Next.js server API routes (/api/invites, /api/links, /api/alerts) with Firebase Admin SDK and Firestore security rules running on the free tier"
+  - "Offline-resilient local emergency actions, local-only video privacy, and a built-in BLE simulator for testing without hardware"
+
+# Tools you used and what for, or "none"
+ai_tools: "Antigravity (AI coding assistant for Android/Next.js implementation, debugging, and documentation)"

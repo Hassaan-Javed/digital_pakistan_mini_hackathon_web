@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/incident_dark_surface"
+    android:fillViewport="true"
+    android:theme="@style/ThemeOverlay.SafeHands.Incident">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/page_margin">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivIncidentEmblem"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:contentDescription="@null" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvIncidentLevel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                    android:textColor="@color/incident_dark_on_surface" />
+
+                <Chronometer
+                    android:id="@+id/chronometerIncident"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:textColor="@color/plum_secondary_container"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="@color/incident_dark_surface_container"
+            app:cardCornerRadius="@dimen/radius_lg"
+            app:strokeColor="@color/incident_dark_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvLocationRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Location: waiting for GPS fix…"
+                    android:textColor="@color/incident_dark_on_surface" />
+
+                <TextView
+                    android:id="@+id/tvRecordingRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Video: Off"
+                    android:textColor="@color/incident_dark_on_surface" />
+
+                <TextView
+                    android:id="@+id/tvCallRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Calls: Idle"
+                    android:textColor="@color/incident_dark_on_surface" />
+
+                <TextView
+                    android:id="@+id/tvAckRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Rescuers responding: Waiting…"
+                    android:textColor="@color/plum_secondary_container" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStopCalls"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="10dp"
+                    android:text="Stop call cascade"
+                    android:textColor="@color/incident_dark_on_surface"
+                    android:visibility="gone"
+                    app:strokeColor="@color/incident_dark_outline" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.hxh.besafe.ui.common.StatusChatBoxView
+            android:id="@+id/activeChatBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="24dp" />
+
+        <com.hxh.besafe.ui.common.HoldToConfirmButton
+            android:id="@+id/btnSafeHold"
+            android:layout_width="match_parent"
+            android:layout_height="64dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="@string/hold_safe_hint"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/incident_dark_on_surface_variant" />
+    </LinearLayout>
+</ScrollView>

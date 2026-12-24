@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-light-primary: #35213F;
+  --color-light-on-primary: #FFFAF7;
+  --color-light-primary-container: #653B55;
+  --color-light-on-primary-container: #FFFAF7;
+  --color-light-secondary: #653B55;
+  --color-light-on-secondary: #FFFAF7;
+  --color-light-secondary-container: #D9A5B3;
+  --color-light-on-secondary-container: #35213F;
+  --color-light-error: #35213F;
+  --color-light-on-error: #FFFAF7;
+  --color-light-error-container: #D9A5B3;
+  --color-light-on-error-container: #35213F;
+  --color-light-background: #F7E9ED;
+  --color-light-on-background: #302A30;
+  --color-light-surface: #F7E9ED;
+  --color-light-surface-container-lowest: #FFFAF7;
+  --color-light-surface-container-low: #F7E9ED;
+  --color-light-surface-container: #EFE0E5;
+  --color-light-on-surface: #302A30;
+  --color-light-on-surface-variant: #5C4D57;
+  --color-light-outline-variant: #E2CBD2;
+
+  --font-display: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+  --font-headline: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", sans-serif;
+  --font-title: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  --font-body: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  --font-label: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  --font-mono: var(--font-spline-sans-mono), "Spline Sans Mono", monospace;
+
+  --text-display-lg: 2.5rem;
+  --text-display-lg--line-height: 2.875rem;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 2rem;
+  --text-headline-lg--line-height: 2.375rem;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 1.25rem;
+  --text-headline-md--line-height: 1.625rem;
+  --text-headline-md--letter-spacing: -0.1px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.5rem;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.75rem;
+  --text-body-sm--line-height: 1rem;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1rem;
+  --text-mono-sm--font-weight: 500;
+}
+
+html,
+body {
+  background-color: #F7E9ED;
+  color: #302A30;
+}
+
+@keyframes gentlePulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.2;
+  }
+}
+
+.catastrophe-pulse {
+  animation: gentlePulse 2.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .catastrophe-pulse {
+    animation: none;
+  }
+}
+
+/* SafeHands Leaflet styling */
+.safehands-map.leaflet-container {
+  background: #F7E9ED;
+  font-family: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+}
+
+.safehands-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.safehands-marker-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 9999px;
+  transition: transform 120ms ease-out;
+}
+
+.safehands-marker-btn:hover,
+.safehands-marker-btn:focus-visible {
+  transform: scale(1.1);
+}
+
+.safehands-marker-btn:focus-visible {
+  outline: 2px solid #35213F;
+  outline-offset: 2px;
+}
+
+.safehands-marker-btn[data-selected="true"] {
+  filter: drop-shadow(0 0 8px rgba(53, 33, 63, 0.45));
+  transform: scale(1.12);
+}
+
+.safehands-map .leaflet-control-zoom {
+  border: 1px solid #E2CBD2 !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(53, 33, 63, 0.08) !important;
+  margin-right: 16px !important;
+  margin-bottom: 12px !important;
+}
+
+.safehands-map .leaflet-control-zoom a {
+  background-color: #FFFAF7 !important;
+  color: #35213F !important;
+  border-bottom-color: #E2CBD2 !important;
+  width: 34px !important;
+  height: 34px !important;
+  line-height: 34px !important;
+  font-weight: 600 !important;
+}
+
+.safehands-map .leaflet-control-zoom a:hover {
+  background-color: #EFE0E5 !important;
+}
+
+.safehands-map .leaflet-control-attribution {
+  background: rgba(255, 250, 247, 0.94) !important;
+  color: #5C4D57 !important;
+  border: 1px solid #E2CBD2;
+  border-radius: 8px;
+  margin: 0 16px 14px 0 !important;
+  padding: 4px 10px !important;
+  font-size: 11px !important;
+  box-shadow: 0 1px 2px rgba(53, 33, 63, 0.05);
+}
+
+.safehands-map .leaflet-control-attribution a {
+  color: #653B55 !important;
+  text-decoration: underline;
+  text-decoration-color: #D9A5B3;
+}

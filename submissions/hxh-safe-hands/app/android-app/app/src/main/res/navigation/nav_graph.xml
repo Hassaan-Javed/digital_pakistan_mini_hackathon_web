@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/signInFragment">
+
+    <!-- Auth -->
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.hxh.besafe.ui.auth.SignInFragment"
+        android:label="Sign In" />
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.hxh.besafe.ui.auth.SignUpFragment"
+        android:label="Create Account" />
+
+    <!-- Victim -->
+    <fragment
+        android:id="@+id/victimHomeFragment"
+        android:name="com.hxh.besafe.ui.victim.VictimHomeFragment"
+        android:label="Home" />
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.hxh.besafe.ui.victim.HistoryFragment"
+        android:label="History" />
+    <fragment
+        android:id="@+id/victimSettingsFragment"
+        android:name="com.hxh.besafe.ui.victim.VictimSettingsFragment"
+        android:label="Settings" />
+    <fragment
+        android:id="@+id/activeIncidentFragment"
+        android:name="com.hxh.besafe.ui.victim.ActiveIncidentFragment"
+        android:label="Active Incident" />
+
+    <!-- Setup / Utility -->
+    <fragment
+        android:id="@+id/permissionsFragment"
+        android:name="com.hxh.besafe.ui.setup.PermissionsFragment"
+        android:label="Permissions" />
+    <fragment
+        android:id="@+id/contactsFragment"
+        android:name="com.hxh.besafe.ui.setup.ContactsFragment"
+        android:label="Trusted Friends" />
+    <fragment
+        android:id="@+id/pairFragment"
+        android:name="com.hxh.besafe.ui.setup.PairFragment"
+        android:label="Pair Wearable" />
+    <fragment
+        android:id="@+id/recordingsFragment"
+        android:name="com.hxh.besafe.ui.setup.RecordingsFragment"
+        android:label="Recordings" />
+
+    <!-- Rescuer -->
+    <fragment
+        android:id="@+id/rescuerMapFragment"
+        android:name="com.hxh.besafe.ui.rescuer.RescuerMapFragment"
+        android:label="Map" />
+    <fragment
+        android:id="@+id/incidentsFragment"
+        android:name="com.hxh.besafe.ui.rescuer.IncidentsFragment"
+        android:label="Incidents" />
+    <fragment
+        android:id="@+id/incidentDetailFragment"
+        android:name="com.hxh.besafe.ui.rescuer.IncidentDetailFragment"
+        android:label="Incident Detail">
+        <argument
+            android:name="incidentId"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/rescuerSettingsFragment"
+        android:name="com.hxh.besafe.ui.rescuer.RescuerSettingsFragment"
+        android:label="Rescuer Settings" />
+</navigation>

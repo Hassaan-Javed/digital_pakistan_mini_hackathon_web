@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Plum semantic level attributes -->
+    <attr name="colorLevelWarning" format="color" />
+    <attr name="colorOnLevelWarning" format="color" />
+    <attr name="colorLevelWarningContainer" format="color" />
+
+    <attr name="colorLevelDanger" format="color" />
+    <attr name="colorOnLevelDanger" format="color" />
+    <attr name="colorLevelDangerContainer" format="color" />
+
+    <attr name="colorLevelCatastrophe" format="color" />
+    <attr name="colorOnLevelCatastrophe" format="color" />
+    <attr name="colorLevelCatastropheContainer" format="color" />
+
+    <!-- Shape/colour coded emblems shared with the web responder map -->
+    <attr name="colorEmblemWarning" format="color" />
+    <attr name="colorEmblemDanger" format="color" />
+    <attr name="colorEmblemCatastrophe" format="color" />
+
+    <!-- Safe circle / Ready chip colours -->
+    <attr name="colorSafeContainer" format="color" />
+    <attr name="colorOnSafeContainer" format="color" />
+
+    <!-- Map placeholder tokens -->
+    <attr name="colorMapBlock" format="color" />
+    <attr name="colorMapRoad" format="color" />
+    <attr name="colorRoute" format="color" />
+
+    <!-- Monospace timer & battery text appearance -->
+    <attr name="textAppearanceMonoSmall" format="reference" />
+</resources>

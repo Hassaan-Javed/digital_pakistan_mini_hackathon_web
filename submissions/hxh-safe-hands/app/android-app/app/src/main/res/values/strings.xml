@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeHands</string>
+    <string name="role_victim">Victim</string>
+    <string name="role_rescuer">Rescuer</string>
+
+    <!-- Nav labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_incidents">Incidents</string>
+
+    <!-- Auth -->
+    <string name="auth_title">SafeHands</string>
+    <string name="auth_subtitle">Eyes-free three-level personal safety</string>
+    <string name="auth_sign_in">Sign in</string>
+    <string name="auth_create_account">Create account</string>
+    <string name="auth_demo_mode">Continue in Local Demo Mode</string>
+    <string name="auth_cloud_not_configured">Firebase config (google-services.json) not found. Running with local demo sync.</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_display_name">Full name</string>
+
+    <!-- Victim Home -->
+    <string name="victim_greeting">Hello, you\'re safe here</string>
+    <string name="victim_subtitle">Choose an alert level or check your trusted friends.</string>
+    <string name="protection_mode_title">Protection Mode</string>
+    <string name="protection_mode_on">Listening for wearable and on-screen alerts</string>
+    <string name="protection_mode_off">Protection is off — turn on before locking your phone</string>
+    <string name="wearable_unpaired">Pair ESP32</string>
+    <string name="wearable_connected">Wearable connected</string>
+    <string name="wearable_disconnected">Wearable offline</string>
+    <string name="wearable_bt_off">Bluetooth off</string>
+
+    <!-- Level buttons -->
+    <string name="level_1_title">1. Warning — Fake Call Alarm</string>
+    <string name="level_1_sub">Hold 1.5 s to trigger a discreet incoming call</string>
+    <string name="level_2_title">2. Danger — Video Record</string>
+    <string name="level_2_sub">Hold 1.5 s to record video saved on this phone</string>
+    <string name="level_3_title">3. Catastrophe — Call Favourites</string>
+    <string name="level_3_sub">Hold 1.5 s to dial contacts &amp; alert rescuers</string>
+    <string name="hold_hint">Hold for 1.5 seconds to send alert</string>
+    <string name="hold_safe_hint">Hold for 3 seconds to confirm you are safe</string>
+    <string name="lower_level_ignored">A higher or equal alert is already active</string>
+
+    <!-- Banner -->
+    <string name="banner_warning_title">1. Warning — Fake Call Alarm</string>
+    <string name="banner_warning_sub">Discreet ring starting in 5 seconds</string>
+    <string name="banner_danger_title">2. Danger — Video Recording</string>
+    <string name="banner_danger_sub">Recording silently — saved on this phone</string>
+    <string name="banner_catastrophe_title">3. Catastrophe — Calling Favourites</string>
+    <string name="banner_catastrophe_sub">Dialing %1$s &amp; alerting rescuers</string>
+    <string name="btn_hold_safe">I am safe</string>
+
+    <!-- Status chatbox -->
+    <string name="status_chat_title">Live status message</string>
+    <string name="status_chat_hint">Tell rescuers what is happening…</string>
+    <string name="preset_followed">I am being followed</string>
+    <string name="preset_kidnapped">I fear being kidnapped</string>
+    <string name="preset_unsafe">I feel unsafe</string>
+    <string name="preset_vehicle">Someone is following me in a vehicle</string>
+    <string name="status_idle_helper">Synced live to rescuers and responder map</string>
+    <string name="status_sending">Sending…</string>
+    <string name="status_sent_at">Sent to rescuers at %1$s</string>
+    <string name="status_offline_queued">Offline — queued to send when connected</string>
+    <string name="status_none_yet">No status message sent yet</string>
+
+    <!-- Trusted friends -->
+    <string name="trusted_friends">Trusted Friends</string>
+    <string name="add">Add</string>
+    <string name="pick_from_contacts">Pick from contacts</string>
+    <string name="contacts_empty">Add at least 1 emergency contact to enable Protection Mode.</string>
+    <string name="contacts_warning_emergency">Never add real emergency numbers (15, 1122, 911, 112) during testing.</string>
+
+    <!-- Rescuer -->
+    <string name="active_incidents">Active Incidents</string>
+    <string name="rescuer_no_alerts">No active alerts</string>
+    <string name="rescuer_no_alerts_sub">You will be alerted immediately if someone in your circle triggers SafeHands.</string>
+    <string name="live_gps">Live GPS</string>
+    <string name="stale_location">Stale (&gt;60 s)</string>
+    <string name="locating">Locating…</string>
+    <string name="video_local_note">Video saved on victim\'s phone</string>
+    <string name="btn_call_name">Call %1$s</string>
+    <string name="btn_navigate">Navigate</string>
+    <string name="btn_responding">I am responding</string>
+    <string name="btn_silence">Silence</string>
+    <string name="btn_responder_map">Open responder map</string>
+
+    <plurals name="incidents_live">
+        <item quantity="one">%d Live</item>
+        <item quantity="other">%d Live</item>
+    </plurals>
+    <plurals name="friends_in_circle_need_help">
+        <item quantity="one">%d friend in your circle needs assistance nearby.</item>
+        <item quantity="other">%d friends in your circle need assistance nearby.</item>
+    </plurals>
+    <plurals name="friends_safe">
+        <item quantity="one">%d other friend in your circle is safe</item>
+        <item quantity="other">%d other friends in your circle are safe</item>
+    </plurals>
+
+    <!-- Notifications -->
+    <string name="channel_protection_name">Protection Mode</string>
+    <string name="channel_wearable_name">Wearable Status</string>
+    <string name="channel_fake_call_name">Incoming Call</string>
+    <string name="channel_incident_alert_name">Emergency Alerts</string>
+    <string name="channel_alert_playback_name">Alert Alarm Sound</string>
+    <string name="channel_sync_name">Background Sync</string>
+</resources>

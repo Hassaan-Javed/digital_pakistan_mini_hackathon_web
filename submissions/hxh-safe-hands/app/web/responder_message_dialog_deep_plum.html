@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responder Message Dialog — SafeHands</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'light-primary': '#35213F',
+            'light-on-primary': '#FFFAF7',
+            'light-secondary': '#653B55',
+            'light-on-secondary': '#FFFAF7',
+            'light-secondary-container': '#D9A5B3',
+            'light-on-secondary-container': '#35213F',
+            'light-surface': '#F7E9ED',
+            'light-surface-container-lowest': '#FFFAF7',
+            'light-surface-container-low': '#F7E9ED',
+            'light-surface-container': '#EFE0E5',
+            'light-on-surface': '#302A30',
+            'light-on-surface-variant': '#5C4D57',
+            'light-outline-variant': '#E2CBD2',
+          },
+          fontFamily: {
+            'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'body': ['"Instrument Sans"', 'sans-serif'],
+            'mono': ['"Spline Sans Mono"', 'monospace'],
+          },
+          fontSize: {
+            'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-transparent font-body antialiased m-0 p-0">
+  <section
+    role="dialog"
+    aria-labelledby="dialog-level-title"
+    class="w-full rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-5 shadow-md flex flex-col gap-4"
+  >
+    <header class="flex items-start justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+          <svg viewBox="0 0 20 20" class="w-4 h-4 shrink-0" aria-hidden="true">
+            <polygon points="6,2 14,2 18,6 18,14 14,18 6,18 2,14 2,6" fill="#D9A5B3" />
+            <text x="10" y="13.5" text-anchor="middle" fill="#35213F" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="10">3</text>
+          </svg>
+          <span id="dialog-level-title" data-design-text-token="label-sm" class="font-body text-label-sm">Level 3 • Catastrophe</span>
+        </span>
+      </div>
+      <button
+        type="button"
+        aria-label="Close incident dialog"
+        class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container flex items-center justify-center transition-colors"
+      >
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <!-- Victim's Live Status Message -->
+    <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3.5 flex flex-col gap-1.5">
+      <div class="flex items-center justify-between gap-2">
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary">Victim Live Status</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">13:56:12</span>
+      </div>
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+        "I am being followed near University Gate 3"
+      </p>
+    </div>
+
+    <!-- Incident Metadata Grid -->
+    <dl class="grid grid-cols-3 gap-2 pt-2 border-t border-light-outline-variant m-0">
+      <div class="flex flex-col gap-0.5">
+        <dt data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Started</dt>
+        <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums m-0">13:51:04</dd>
+      </div>
+      <div class="flex flex-col gap-0.5">
+        <dt data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Last update</dt>
+        <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums m-0">8s ago</dd>
+      </div>
+      <div class="flex flex-col gap-0.5">
+        <dt data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Accuracy</dt>
+        <dd data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums m-0">±8 m</dd>
+      </div>
+    </dl>
+  </section>
+</body>
+</html>

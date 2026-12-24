@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_margin">20dp</dimen>
+    <dimen name="gutter_xs">4dp</dimen>
+    <dimen name="gutter_sm">8dp</dimen>
+    <dimen name="gutter_md">12dp</dimen>
+    <dimen name="gutter_lg">16dp</dimen>
+    <dimen name="gutter_xl">24dp</dimen>
+    <dimen name="section_gap">32dp</dimen>
+
+    <dimen name="radius_xs">4dp</dimen>
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">12dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+
+    <dimen name="min_touch_target">48dp</dimen>
+    <dimen name="level_button_height">74dp</dimen>
+    <dimen name="max_content_width">600dp</dimen>
+    <dimen name="card_stroke_width">1dp</dimen>
+</resources>

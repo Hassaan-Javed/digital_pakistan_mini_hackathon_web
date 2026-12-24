@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="256dp"
+    android:viewportWidth="360"
+    android:viewportHeight="256">
+    <path
+        android:fillColor="@color/plum_background"
+        android:pathData="M0,0 L360,0 L360,256 L0,256 Z" />
+    <!-- Soft city blocks matching rescuer_home_deep_plum.html -->
+    <path android:fillColor="@color/map_block" android:pathData="M28,18 L104,18 Q114,18 114,28 L114,80 Q114,90 104,90 L28,90 Q18,90 18,80 L18,28 Q18,18 28,18 Z" />
+    <path android:fillColor="@color/map_block" android:pathData="M150,24 L240,24 Q250,24 250,34 L250,74 Q250,84 240,84 L150,84 Q140,84 140,74 L140,34 Q140,24 150,24 Z" />
+    <path android:fillColor="@color/map_block_alt" android:pathData="M280,16 L334,16 Q344,16 344,26 L344,96 Q344,106 334,106 L280,106 Q270,106 270,96 L270,26 Q270,16 280,16 Z" />
+    <path android:fillColor="@color/map_block" android:pathData="M34,114 L122,114 Q132,114 132,124 L132,188 Q132,198 122,198 L34,198 Q24,198 24,188 L24,124 Q24,114 34,114 Z" />
+    <path android:fillColor="@color/map_block" android:pathData="M166,110 L248,110 Q258,110 258,120 L258,190 Q258,200 248,200 L166,200 Q156,200 156,190 L156,120 Q156,110 166,110 Z" />
+    <path android:fillColor="@color/map_block" android:pathData="M284,128 L334,128 Q344,128 344,138 L344,224 Q344,234 334,234 L284,234 Q274,234 274,224 L274,138 Q274,128 284,128 Z" />
+    <!-- Roads in Cream -->
+    <path android:pathData="M0,98 L360,98" android:strokeWidth="10" android:strokeColor="@color/map_road" />
+    <path android:pathData="M132,0 L132,256" android:strokeWidth="10" android:strokeColor="@color/map_road" />
+    <path android:pathData="M262,0 L262,256" android:strokeWidth="8" android:strokeColor="@color/map_road" />
+    <path android:pathData="M0,212 L360,212" android:strokeWidth="8" android:strokeColor="@color/map_road" />
+    <!-- Route guide line -->
+    <path
+        android:pathData="M88,180 L132,180 L132,98 L206,98"
+        android:strokeWidth="3.5"
+        android:strokeColor="@color/map_route"
+        android:strokeLineCap="round" />
+    <!-- Rescuer marker dot -->
+    <path android:fillColor="@color/plum_secondary" android:strokeColor="@color/map_road" android:strokeWidth="2.5"
+        android:pathData="M88,172 A8,8 0 1,1 87.99,172 Z" />
+    <!-- Victim halo & pin -->
+    <path android:fillColor="#73D9A5B3"
+        android:pathData="M206,76 A22,22 0 1,1 205.99,76 Z" />
+    <path android:fillColor="@color/plum_primary" android:strokeColor="@color/map_road" android:strokeWidth="2.5"
+        android:pathData="M206,88 A10,10 0 1,1 205.99,88 Z" />
+</vector>

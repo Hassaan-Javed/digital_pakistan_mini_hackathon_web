@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- D6: Deep Plum is light-only. Inherit the light Material 3 theme even in night mode. -->
+    <style name="Theme.BeSafe" parent="Base.Theme.BeSafe" />
+</resources>

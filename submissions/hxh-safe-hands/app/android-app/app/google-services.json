@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16720639019",
+    "project_id": "besafe-6150c",
+    "storage_bucket": "besafe-6150c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16720639019:android:47a4c68f599e257612666e",
+        "android_client_info": {
+          "package_name": "com.hxh.besafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2DWtfE5_KO-_41csjar7i4EBNCeiI2XI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

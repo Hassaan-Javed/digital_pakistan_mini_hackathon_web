@@ -1,0 +1,73 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+
+    function isResponder() {
+      return signedIn() &&
+        exists(/databases/$(database)/documents/responders/$(request.auth.uid));
+    }
+
+    // Status message must be absent or at most 200 characters
+    function statusOk(data, field) {
+      return !(field in data) || (data[field] is string && data[field].size() <= 200);
+    }
+
+    match /users/{uid} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+    }
+
+    match /userStatuses/{uid} {
+      allow read: if isResponder() || (signedIn() &&
+        (uid == request.auth.uid ||
+         request.auth.uid in resource.data.rescuerUids));
+      allow create, update: if signedIn() && request.auth.uid == uid &&
+        request.resource.data.victimUid == uid &&
+        statusOk(request.resource.data, 'message');
+      allow delete: if false;
+    }
+
+    match /responders/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    match /links/{id} {
+      allow read: if signedIn() &&
+        (resource.data.victimUid == request.auth.uid ||
+         resource.data.rescuerUid == request.auth.uid);
+      allow create, update: if false;
+      allow delete: if signedIn() && resource.data.victimUid == request.auth.uid;
+    }
+
+    match /incidents/{id} {
+      allow read: if isResponder() || (signedIn() &&
+        (resource.data.victimUid == request.auth.uid ||
+         request.auth.uid in resource.data.rescuerUids));
+
+      allow create: if signedIn() &&
+        request.resource.data.victimUid == request.auth.uid &&
+        request.resource.data.level in [1, 2, 3] &&
+        request.resource.data.status == 'active' &&
+        statusOk(request.resource.data, 'statusMessage');
+
+      allow update: if signedIn() && (
+        // Victim: update own active incident, level can only go up
+        (resource.data.victimUid == request.auth.uid &&
+         resource.data.status == 'active' &&
+         request.resource.data.victimUid == resource.data.victimUid &&
+         request.resource.data.level in [1, 2, 3] &&
+         request.resource.data.level >= resource.data.level &&
+         statusOk(request.resource.data, 'statusMessage')) ||
+        // Rescuer: may only add to ackBy
+        (request.auth.uid in resource.data.rescuerUids &&
+         request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ackBy']))
+      );
+
+      allow delete: if false;
+    }
+
+    // inviteCodes has no rule: clients are denied. Only the Admin SDK touches it.
+  }
+}

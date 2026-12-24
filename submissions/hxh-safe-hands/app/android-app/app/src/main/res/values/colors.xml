@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Plum Light Palette (Material 3 roles) -->
+    <color name="plum_primary">#35213F</color>
+    <color name="plum_on_primary">#FFFAF7</color>
+    <color name="plum_primary_container">#653B55</color>
+    <color name="plum_on_primary_container">#FFFAF7</color>
+
+    <color name="plum_secondary">#653B55</color>
+    <color name="plum_on_secondary">#FFFAF7</color>
+    <color name="plum_secondary_container">#D9A5B3</color>
+    <color name="plum_on_secondary_container">#35213F</color>
+
+    <color name="plum_tertiary">#8A5A6B</color>
+    <color name="plum_on_tertiary">#FFFAF7</color>
+    <color name="plum_tertiary_container">#F2D7DF</color>
+    <color name="plum_on_tertiary_container">#35213F</color>
+
+    <color name="plum_error">#BA1A1A</color>
+    <color name="plum_on_error">#FFFFFF</color>
+    <color name="plum_error_container">#FFDAD6</color>
+    <color name="plum_on_error_container">#410002</color>
+
+    <color name="plum_background">#F7E9ED</color>
+    <color name="plum_on_background">#302A30</color>
+    <color name="plum_surface">#F7E9ED</color>
+    <color name="plum_on_surface">#302A30</color>
+    <color name="plum_on_surface_variant">#5C4D57</color>
+
+    <color name="plum_surface_container_lowest">#FFFAF7</color>
+    <color name="plum_surface_container_low">#F7E9ED</color>
+    <color name="plum_surface_container">#EFE0E5</color>
+    <color name="plum_surface_container_high">#E9D8DE</color>
+    <color name="plum_surface_container_highest">#E3D1D8</color>
+    <color name="plum_surface_variant">#EFE0E5</color>
+    <color name="plum_surface_dim">#E3D1D8</color>
+    <color name="plum_surface_bright">#FFFAF7</color>
+
+    <color name="plum_outline">#8E7C87</color>
+    <color name="plum_outline_variant">#E2CBD2</color>
+
+    <color name="plum_inverse_surface">#3A2F38</color>
+    <color name="plum_inverse_on_surface">#FFFAF7</color>
+    <color name="plum_inverse_primary">#D9A5B3</color>
+
+    <!-- Level Action Button Tokens (Deep Plum design) -->
+    <color name="level_warning">#D9A5B3</color>
+    <color name="level_on_warning">#35213F</color>
+    <color name="level_warning_container">#FFFAF7</color>
+
+    <color name="level_danger">#653B55</color>
+    <color name="level_on_danger">#FFFAF7</color>
+    <color name="level_danger_container">#D9A5B3</color>
+
+    <color name="level_catastrophe">#35213F</color>
+    <color name="level_on_catastrophe">#FFFAF7</color>
+    <color name="level_catastrophe_container">#D9A5B3</color>
+
+    <!-- Emblem Colours (shared with Responder Web Map) -->
+    <color name="emblem_warning">#E8A317</color>
+    <color name="emblem_danger">#E8711A</color>
+    <color name="emblem_catastrophe">#C62828</color>
+
+    <!-- Safe circle / Ready chip -->
+    <color name="safe_container">#D9A5B3</color>
+    <color name="on_safe_container">#35213F</color>
+
+    <!-- Map placeholder colours (from rescuer reference SVG) -->
+    <color name="map_block">#EAD6DD</color>
+    <color name="map_block_alt">#E3CBD3</color>
+    <color name="map_road">#FFFAF7</color>
+    <color name="map_route">#653B55</color>
+
+    <!-- Discreet Dark Plum Active Incident Overlay -->
+    <color name="incident_dark_surface">#241628</color>
+    <color name="incident_dark_surface_container">#311F36</color>
+    <color name="incident_dark_surface_high">#3E2844</color>
+    <color name="incident_dark_on_surface">#FFFAF7</color>
+    <color name="incident_dark_on_surface_variant">#DBC7CE</color>
+    <color name="incident_dark_outline">#5E425D</color>
+
+    <!-- System-dialer Fake Call colours -->
+    <color name="fakecall_bg">#121214</color>
+    <color name="fakecall_surface">#1E1E22</color>
+    <color name="fakecall_answer">#2E7D32</color>
+    <color name="fakecall_decline">#C62828</color>
+
+    <!-- Launcher Icon background -->
+    <color name="ic_launcher_background">#F6E0E6</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ripple_on_light">#1F35213F</color>
+    <color name="ripple_on_dark">#29FFFAF7</color>
+</resources>

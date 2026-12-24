@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Deep Plum Light Theme (Material 3) -->
+    <style name="Base.Theme.BeSafe" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/plum_primary</item>
+        <item name="colorOnPrimary">@color/plum_on_primary</item>
+        <item name="colorPrimaryContainer">@color/plum_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/plum_on_primary_container</item>
+
+        <item name="colorSecondary">@color/plum_secondary</item>
+        <item name="colorOnSecondary">@color/plum_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/plum_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/plum_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/plum_tertiary</item>
+        <item name="colorOnTertiary">@color/plum_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/plum_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/plum_on_tertiary_container</item>
+
+        <item name="colorError">@color/plum_error</item>
+        <item name="colorOnError">@color/plum_on_error</item>
+        <item name="colorErrorContainer">@color/plum_error_container</item>
+        <item name="colorOnErrorContainer">@color/plum_on_error_container</item>
+
+        <item name="android:colorBackground">@color/plum_background</item>
+        <item name="colorOnBackground">@color/plum_on_background</item>
+        <item name="colorSurface">@color/plum_surface</item>
+        <item name="colorOnSurface">@color/plum_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/plum_on_surface_variant</item>
+
+        <item name="colorSurfaceContainerLowest">@color/plum_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/plum_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/plum_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/plum_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/plum_surface_container_highest</item>
+        <item name="colorSurfaceVariant">@color/plum_surface_variant</item>
+        <item name="colorSurfaceDim">@color/plum_surface_dim</item>
+        <item name="colorSurfaceBright">@color/plum_surface_bright</item>
+
+        <item name="colorOutline">@color/plum_outline</item>
+        <item name="colorOutlineVariant">@color/plum_outline_variant</item>
+
+        <item name="colorSurfaceInverse">@color/plum_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/plum_inverse_on_surface</item>
+        <item name="colorPrimaryInverse">@color/plum_inverse_primary</item>
+
+        <!-- Custom SafeHands level and emblem tokens -->
+        <item name="colorLevelWarning">@color/level_warning</item>
+        <item name="colorOnLevelWarning">@color/level_on_warning</item>
+        <item name="colorLevelWarningContainer">@color/level_warning_container</item>
+
+        <item name="colorLevelDanger">@color/level_danger</item>
+        <item name="colorOnLevelDanger">@color/level_on_danger</item>
+        <item name="colorLevelDangerContainer">@color/level_danger_container</item>
+
+        <item name="colorLevelCatastrophe">@color/level_catastrophe</item>
+        <item name="colorOnLevelCatastrophe">@color/level_on_catastrophe</item>
+        <item name="colorLevelCatastropheContainer">@color/level_catastrophe_container</item>
+
+        <item name="colorEmblemWarning">@color/emblem_warning</item>
+        <item name="colorEmblemDanger">@color/emblem_danger</item>
+        <item name="colorEmblemCatastrophe">@color/emblem_catastrophe</item>
+
+        <item name="colorSafeContainer">@color/safe_container</item>
+        <item name="colorOnSafeContainer">@color/on_safe_container</item>
+
+        <item name="colorMapBlock">@color/map_block</item>
+        <item name="colorMapRoad">@color/map_road</item>
+        <item name="colorRoute">@color/map_route</item>
+
+        <!-- Material 3 Typography mapping -->
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.SafeHands.DisplaySmall</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.SafeHands.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.SafeHands.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.SafeHands.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.SafeHands.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.SafeHands.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.SafeHands.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.SafeHands.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.SafeHands.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.SafeHands.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.SafeHands.LabelSmall</item>
+        <item name="textAppearanceMonoSmall">@style/TextAppearance.SafeHands.MonoSmall</item>
+
+        <!-- Material 3 Shapes -->
+        <item name="shapeAppearanceCornerExtraSmall">@style/ShapeAppearance.SafeHands.ExtraSmall</item>
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.SafeHands.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.SafeHands.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.SafeHands.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.SafeHands.ExtraLarge</item>
+
+        <!-- Window appearance -->
+        <item name="android:windowBackground">@color/plum_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Default widget styles -->
+        <item name="materialCardViewOutlinedStyle">@style/Widget.SafeHands.Card.Outlined</item>
+        <item name="bottomNavigationStyle">@style/Widget.SafeHands.BottomNavigation</item>
+        <item name="textInputStyle">@style/Widget.SafeHands.TextInputLayout</item>
+    </style>
+
+    <style name="Theme.BeSafe" parent="Base.Theme.BeSafe" />
+
+    <!-- Splash screen theme (Android 12+ SplashScreen API) -->
+    <style name="Theme.BeSafe.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/plum_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_logo_shield</item>
+        <item name="postSplashScreenTheme">@style/Theme.BeSafe</item>
+    </style>
+
+    <!-- Discreet Dark Plum Overlay for Active Incident screen -->
+    <style name="ThemeOverlay.SafeHands.Incident" parent="ThemeOverlay.Material3.Dark">
+        <item name="colorPrimary">@color/plum_secondary_container</item>
+        <item name="colorOnPrimary">@color/plum_primary</item>
+        <item name="colorSurface">@color/incident_dark_surface</item>
+        <item name="android:colorBackground">@color/incident_dark_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/incident_dark_surface_container</item>
+        <item name="colorSurfaceContainerLow">@color/incident_dark_surface</item>
+        <item name="colorSurfaceContainer">@color/incident_dark_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/incident_dark_surface_high</item>
+        <item name="colorOnSurface">@color/incident_dark_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/incident_dark_on_surface_variant</item>
+        <item name="colorOutline">@color/incident_dark_outline</item>
+        <item name="colorOutlineVariant">@color/incident_dark_outline</item>
+    </style>
+
+    <!-- System-dialer style theme for Fake Call activity -->
+    <style name="Theme.SafeHands.FakeCall" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/fakecall_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Full-screen lockscreen Rescuer Alert theme -->
+    <style name="Theme.SafeHands.Alert" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/plum_secondary_container</item>
+        <item name="colorOnPrimary">@color/plum_primary</item>
+        <item name="android:windowBackground">@color/incident_dark_surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Widget Styles -->
+    <style name="Widget.SafeHands.Card.Outlined" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainerLowest</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+        <item name="strokeWidth">@dimen/card_stroke_width</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.SafeHands.Large</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="Widget.SafeHands.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/plum_surface_container_lowest</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.SafeHands.BottomNav.ActiveIndicator</item>
+        <item name="itemIconTint">@color/bottom_nav_tint</item>
+        <item name="itemTextColor">@color/bottom_nav_tint</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.SafeHands.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/plum_secondary_container</item>
+    </style>
+
+    <style name="Widget.SafeHands.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_md</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_md</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_md</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_md</item>
+        <item name="boxStrokeColor">@color/text_input_stroke</item>
+        <item name="boxBackgroundColor">@color/plum_surface_container_lowest</item>
+    </style>
+
+    <style name="Widget.SafeHands.Chip.Status" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/plum_safe_chip_bg</item>
+        <item name="android:textColor">@color/plum_on_secondary_container</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipMinHeight">28dp</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.SafeHands.Full</item>
+    </style>
+
+    <style name="Widget.SafeHands.Chip.Preset" parent="Widget.Material3.Chip.Suggestion">
+        <item name="chipBackgroundColor">@color/plum_surface_container</item>
+        <item name="chipStrokeColor">@color/plum_outline_variant</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/plum_on_surface</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.SafeHands.Full</item>
+    </style>
+
+    <style name="Widget.SafeHands.Button.RoleSegment" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">36dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="backgroundTint">@color/role_segment_bg</item>
+        <item name="android:textColor">@color/role_segment_fg</item>
+        <item name="iconTint">@color/role_segment_fg</item>
+        <item name="iconSize">16dp</item>
+        <item name="iconPadding">6dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.SafeHands.Full</item>
+        <item name="android:textAppearance">@style/TextAppearance.SafeHands.LabelMedium</item>
+    </style>
+
+    <style name="Widget.SafeHands.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/plum_secondary_container</item>
+        <item name="android:textColor">@color/plum_on_secondary_container</item>
+        <item name="iconTint">@color/plum_on_secondary_container</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.SafeHands.Medium</item>
+    </style>
+</resources>
